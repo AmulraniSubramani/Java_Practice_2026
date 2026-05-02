@@ -2,6 +2,8 @@ package AccessModofier;
 
 public class Company {
 
+	
+	// adding comments for access modifier 
 	public String  name;
 	private int sharePrice;
 	protected String hq;
